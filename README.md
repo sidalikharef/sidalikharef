@@ -15,7 +15,7 @@
 
 <a href="https://sidalikharef.cc/"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT_SITE-FF5837?style=for-the-badge&labelColor=171719&color=FF5837" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/sid-ali-kharef-b5195419b/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF5837?style=for-the-badge&labelColor=171719&color=FF5837" alt="LinkedIn" /></a>
-<a href="mailto:sidalikharef@gmail.com"><img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-FF5837?style=for-the-badge&labelColor=171719&color=FF5837" alt="Email" /></a>
+<a href="mailto:contact@sidalikharef.cc"><img src="https://img.shields.io/badge/EMAIL-LET'S_TALK-FF5837?style=for-the-badge&labelColor=171719&color=FF5837" alt="Email" /></a>
 <a href="https://github.com/sidalikharef?tab=repositories"><img src="https://img.shields.io/badge/GITHUB-OPEN_SOURCE-FF5837?style=for-the-badge&labelColor=171719&color=FF5837" alt="Repositories" /></a>
 
 <br />
@@ -26,7 +26,7 @@
 
 <br /><br />
 
-**PRODUCT & SYSTEMS ENGINEER** &nbsp; · &nbsp; **ERP & SOFTWARE ARCHITECT** &nbsp; · &nbsp; **FULL-STACK DEVELOPER**
+**SENIOR SOFTWARE ENGINEER** &nbsp; · &nbsp; **FINTECH, ERP & SAAS** &nbsp; · &nbsp; **FULL-STACK & SECURITY ENGINEERING**
 
 *Building connected software systems — from business requirements and data architecture to deployment, automation, and production operations.*
 
@@ -47,6 +47,8 @@ I work across the full product lifecycle: requirements, architecture, schema des
 
 ### `// CURRENTLY`
 
+- **Co-Founder, Co-Owner & Board Member · JiPay** — senior full-stack and security engineering, architecture, infrastructure and production delivery.
+- **Founder · PARQ DZ & ERP DZ** — independent software products in active development.
 - **Software Engineer · Belsons Technologies** — enterprise ERP platform built with Django, Angular, PostgreSQL and Celery.
 - **Co-Founder & Senior Full-Stack Engineer · VistroLink Group** — SaaS products, mobile apps, backend systems and automation.
 - **Independent contractor** — remote delivery for international clients.
@@ -100,13 +102,14 @@ I work across the full product lifecycle: requirements, architecture, schema des
 
 | Layer | Tools and technologies |
 | :--- | :--- |
-| **Backend** | Go, Python, Django REST Framework, Node.js, Express.js, AdonisJS |
+| **Backend** | Go, Gin, Fiber, Python, Django REST Framework, FastAPI, Node.js, Express.js, AdonisJS |
 | **Frontend** | TypeScript, React, Next.js, Angular, Tailwind CSS |
 | **Mobile** | React Native, Expo |
 | **Data** | PostgreSQL, Prisma ORM, MongoDB, SQLite, Redis |
 | **Infrastructure** | Docker, Podman, Cloudflare, Cloudflare R2, S3-compatible object storage |
 | **Build / Delivery** | Git, GitHub, GitLab CI/CD, Turborepo, pnpm workspaces |
 | **Jobs / Integrations** | Celery, REST APIs, notifications, CSV/SFTP processing |
+| **Desktop & AI** | Rust, Tauri, Electron, faster-whisper, local inference |
 | **Commerce / CMS** | WordPress, WooCommerce, Strapi, PHP |
 
 <br />
@@ -114,31 +117,61 @@ I work across the full product lifecycle: requirements, architecture, schema des
 <a id="work"></a>
 <img src="assets/work.png" width="100%" alt="03 / Selected Work" />
 
-### `01` &nbsp; CarGrid / DealerLink — Automotive marketplace & dealer management
+### 01 · JiPay — FinTech & Payment Service Provider
+
+**Co-Founder, Co-Owner & Board Member | Senior Full-Stack & Security Engineer**
+
+Algerian payment services platform in pre-launch development. Leading engineering across payment infrastructure, software architecture, merchant onboarding, KYC/KYB, secure authentication, transaction workflows, enterprise administration, auditability, CI/CD, application builds, server administration and production deployment.
+
+`Go` `Next.js` `React Native` `Expo` `PostgreSQL` `Redis` `Docker`
+
+**Official launch coming soon — date to be announced.**
+
+[jipay.dz](https://jipay.dz/) · [jipay.com.dz](https://jipay.com.dz/) · [LinkedIn](https://www.linkedin.com/company/jipaydz/posts/) · [Instagram](https://www.instagram.com/eurl_jipay/) · [TikTok](https://www.tiktok.com/@jipay37)
+
+### 02 · PARQ DZ — Automotive ERP & Fleet Management
+
+**Founder & Full-Stack Engineer · Commercial SaaS · In Active Development**
+
+An independent automotive ERP for Algerian rental agencies, dealerships, showrooms, importers and fleet operators. Centralizes vehicles, reservations, rental contracts, customers, documents, financial reporting and multi-agency operations.
+
+`Next.js` `React` `TypeScript` `Tailwind CSS` `PostgreSQL` `Docker`
+
+[Visit official website](https://parq.sidalikharef.cc/) · [View case study](https://sidalikharef.cc/projects/parq) · [Subscription, demo & sales inquiries](mailto:contact@sidalikharef.cc?subject=PARQ%20DZ)
+
+### 03 · ERP DZ — Enterprise Management Software
+
+**Independent product · In Active Development**
+
+Business management software for Algerian companies, focused on purchasing, inventory, sales, invoicing and multi-branch operations.
+
+[Business inquiries](mailto:contact@sidalikharef.cc?subject=ERP%20DZ)
+
+### 04 · Tarjuman — Offline-first AI Translation
+
+Independent cross-platform translation and meeting transcription software, combining speech recognition, machine translation, audio capture and local inference. In active development; intended to be free to use at launch.
+
+`Rust` `Tauri` `React` `TypeScript` `Python` `faster-whisper`
+
+### `05` &nbsp; CarGrid / DealerLink — Automotive marketplace & dealer management
 
 Multi-role vehicle marketplace systems featuring inventory, listings, valuations, media, saved vehicles and offer management for buyers, sellers and administrators.
 
 `Next.js` `React Native` `Express.js` `Prisma` `PostgreSQL` `Cloudflare R2`
 
-### `02` &nbsp; NovaBank / JiPay — Digital wallet & fintech MVP
-
-Connected mobile and admin workflows for authentication, KYC onboarding, wallets, payment requests, QR/link payments, notifications and access control. **Stage: MVP.**
-
-`React Native` `Expo` `Go` `Next.js` `PostgreSQL`
-
-### `03` &nbsp; Nebula App — Accounting workflows & onboarding
+### `06` &nbsp; Nebula App — Accounting workflows & onboarding
 
 Mobile onboarding, signup, OTP verification, business forms, API connectivity, validation and dashboard interfaces.
 
 `React Native` `Expo` `Next.js` `TypeScript`
 
-### `04` &nbsp; Automotive Inventory Automation
+### `07` &nbsp; Automotive Inventory Automation
 
 Inventory import and synchronization for WordPress/WooCommerce through CSV/SFTP feeds, batch jobs, attributes, media processing and AI-assisted vehicle descriptions.
 
 `PHP` `WordPress` `WooCommerce` `SFTP` `REST APIs`
 
-### `05` &nbsp; Open-source & personal engineering
+### `08` &nbsp; Open-source & personal engineering
 
 Experiments and tools across remote-control software, CCTV/computer vision, image processing, developer utilities and self-hosted infrastructure.
 
@@ -148,6 +181,14 @@ Experiments and tools across remote-control software, CCTV/computer vision, imag
 
 <a id="experience"></a>
 <img src="assets/experience.png" width="100%" alt="04 / Experience" />
+
+### JiPay — Co-Founder, Co-Owner & Board Member | Senior Full-Stack & Security Engineer
+
+*Algeria · FinTech / PSP · Pre-launch*
+
+Contributing to company strategy while leading payment platform architecture, full-stack engineering, cybersecurity, infrastructure, DevOps, builds and production deployments.
+
+[jipay.dz](https://jipay.dz/) · [jipay.com.dz](https://jipay.com.dz/) · [LinkedIn](https://www.linkedin.com/company/jipaydz/posts/) · [Instagram](https://www.instagram.com/eurl_jipay/) · [TikTok](https://www.tiktok.com/@jipay37)
 
 ### <code>2026 → PRESENT</code> &nbsp; Belsons Technologies — Software Engineer
 
@@ -165,7 +206,7 @@ Co-building SaaS platforms and client products. Product architecture, React/Next
 
 **Core:** `Next.js` `React Native` `Go` `Node.js` `Prisma` `Docker` `Cloudflare`
 
-### <code>2019 → PRESENT</code> &nbsp; Independent Contractor — Full-Stack Developer & SaaS Engineer
+### <code>2019 → PRESENT</code> &nbsp; Independent Contractor / Freelance — Senior Full-Stack Developer & SaaS Engineer
 
 *Algeria · Remote · October 2019 – Present*
 
@@ -173,7 +214,7 @@ End-to-end client delivery: requirements, architecture, SaaS, mobile features, a
 
 **Core:** `React` `Next.js` `Node.js` `Go` `Expo` `PostgreSQL` `MongoDB` `Prisma`
 
-### <code>2024 → 2026</code> &nbsp; The Web Is Mine — Full-Stack, Mobile & Backend Developer
+### <code>2024 → 2026</code> &nbsp; The Web Is Mine — Senior Full-Stack Developer | React Native & Backend Engineer
 
 *Algeria · Freelance · January 2024 – June 2026*
 
@@ -204,12 +245,12 @@ Worked on modular CRM/ERP features: configurable business processes, backend API
 
 I can help with **architecture, backend systems, ERP workflows, full-stack applications, mobile products, integrations and deployment**.
 
-<a href="mailto:sidalikharef@gmail.com"><img src="https://img.shields.io/badge/LET'S_TALK-SEND_AN_EMAIL-FF5837?style=for-the-badge&labelColor=171719&color=FF5837" alt="Email me" /></a>
+<a href="mailto:contact@sidalikharef.cc"><img src="https://img.shields.io/badge/LET'S_TALK-SEND_AN_EMAIL-FF5837?style=for-the-badge&labelColor=171719&color=FF5837" alt="Email me" /></a>
 <a href="https://sidalikharef.cc/"><img src="https://img.shields.io/badge/VIEW-WEBSITE-FF5837?style=for-the-badge&labelColor=171719&color=FF5837" alt="Website" /></a>
 
 <br /><br />
 
-**[sidalikharef.cc](https://sidalikharef.cc/)** &nbsp; / &nbsp; **[LinkedIn](https://www.linkedin.com/in/sid-ali-kharef-b5195419b/)** &nbsp; / &nbsp; **[GitHub](https://github.com/sidalikharef)** &nbsp; / &nbsp; **[Email](mailto:sidalikharef@gmail.com)**
+**[sidalikharef.cc](https://sidalikharef.cc/)** &nbsp; / &nbsp; **[LinkedIn](https://www.linkedin.com/in/sid-ali-kharef-b5195419b/)** &nbsp; / &nbsp; **[GitHub](https://github.com/sidalikharef)** &nbsp; / &nbsp; **[Email](mailto:contact@sidalikharef.cc)**
 
 <sub>DESIGNED TO MATCH THE SID-ALI KHAREF PORTFOLIO · 2026</sub>
 
