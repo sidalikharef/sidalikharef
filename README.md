@@ -79,7 +79,7 @@ A unified platform for Algerian car rental agencies, dealerships, showrooms, imp
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `PostgreSQL` `Docker`
 
-[![Visit PARQ DZ](https://img.shields.io/badge/PARQ_DZ-Visit_website-FF5837?style=flat-square&labelColor=171719)](https://parq.sidalikharef.cc/)
+[![Visit PARQ DZ](https://img.shields.io/badge/PARQ_DZ-Visit_website-FF5837?style=flat-square&labelColor=171719)](https://parqdz.online/)
 [![Case study](https://img.shields.io/badge/Case_study-Read_more-FF5837?style=flat-square&labelColor=171719)](https://sidalikharef.cc/projects/parq)
 [![Sales](https://img.shields.io/badge/Sales-Subscriptions_%26_demos-FF5837?style=flat-square&labelColor=171719)](mailto:contact@sidalikharef.cc?subject=PARQ%20DZ)
 
