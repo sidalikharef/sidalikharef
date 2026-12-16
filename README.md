@@ -103,6 +103,33 @@ Cross-platform translation and meeting transcription software combining speech r
 
 ---
 
+### Movirune — Open-Source Media Player & Streaming Ecosystem
+
+**Founder, Project Lead & Core Maintainer** · Free & Open Source (GPL-3.0-or-later) · In active development
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sidalikharef/movirune/develop/assets/branding/dark.png">
+    <img src="https://raw.githubusercontent.com/sidalikharef/movirune/develop/assets/branding/light.png" width="320" alt="Movirune logo">
+  </picture>
+</div>
+
+An independent open-source media player, discovery platform and streaming ecosystem powered by Rust. Built for a unified cinematic entertainment experience across desktop, smart TV, mobile and web targets — with user-controlled media sources, transparent platform status, and no mandatory subscription for basic local playback.
+
+- Rust media core & playback planning (FFprobe inspection, device-profile decisions)
+- Tauri desktop shell + Preact/TypeScript UI
+- Optional Go + PostgreSQL backend (accounts/profiles/sync, experimental)
+- Cross-platform roadmap: Fedora experimental, Windows in development, TV/mobile/web planned
+
+`Rust` `Tauri` `Preact` `TypeScript` `Go` `PostgreSQL` `FFmpeg`
+
+[![GitHub](https://img.shields.io/badge/GitHub-movirune-FF5837?style=flat-square&labelColor=171719)](https://github.com/sidalikharef/movirune)
+[![Website](https://img.shields.io/badge/Website-movirune.sidalikharef.cc-FF5837?style=flat-square&labelColor=171719)](https://movirune.sidalikharef.cc)
+[![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/bcdaaJrh5)
+[![Case study](https://img.shields.io/badge/Case_study-Read_more-FF5837?style=flat-square&labelColor=171719)](https://sidalikharef.cc/projects/movirune)
+
+---
+
 <a id="experience"></a>
 
 ## Professional experience
