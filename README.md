@@ -123,8 +123,8 @@ An independent open-source media player, discovery platform and streaming ecosys
 
 `Rust` `Tauri` `Preact` `TypeScript` `Go` `PostgreSQL` `FFmpeg`
 
+[![Website](https://img.shields.io/badge/Official_Website-movirune.sidalikharef.cc-FF5837?style=flat-square&labelColor=171719)](https://movirune.sidalikharef.cc/)
 [![GitHub](https://img.shields.io/badge/GitHub-movirune-FF5837?style=flat-square&labelColor=171719)](https://github.com/sidalikharef/movirune)
-[![Website](https://img.shields.io/badge/Website-movirune.sidalikharef.cc-FF5837?style=flat-square&labelColor=171719)](https://movirune.sidalikharef.cc)
 [![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/bcdaaJrh5)
 [![Case study](https://img.shields.io/badge/Case_study-Read_more-FF5837?style=flat-square&labelColor=171719)](https://sidalikharef.cc/projects/movirune)
 
