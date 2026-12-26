@@ -85,6 +85,22 @@ A unified platform for Algerian car rental agencies, dealerships, showrooms, imp
 
 ---
 
+### Lalla Élégance — Bridal & Ceremony Retail & Rental ERP
+
+**Product Development & Full-Stack Engineering** · In active development
+
+A bridal and occasionwear platform combining a customer-facing showcase with a dedicated business administration ERP for dress rentals and sales.
+
+- Product catalog, variants, stock tracking and item-level availability
+- Rental reservations, sales, invoicing and customer management
+- Finance, operational calendars and automated notifications
+
+`Go` `Next.js` `React` `TypeScript` `PostgreSQL` `Docker`
+
+[![Visit Lalla Élégance](https://img.shields.io/badge/LALLA_%C3%89L%C3%89GANCE-Visit_showcase-FF5837?style=flat-square&labelColor=171719)](https://lalla-elegance.sidalikharef.cc/)
+
+---
+
 ### ERP DZ — Enterprise Management Software
 
 **Independent product** · In active development
