@@ -243,7 +243,7 @@ Developer utilities, computer vision, image processing, remote-control tools and
 
 Available for remote collaboration, software engineering projects and product inquiries.
 
-**[Portfolio](https://sidalikharef.cc/) · [LinkedIn](https://www.linkedin.com/in/sid-ali-kharef-b5195419b/) · [contact@sidalikharef.cc](mailto:contact@sidalikharef.cc)**
+**[Portfolio](https://sidalikharef.cc/) · [LinkedIn](https://www.linkedin.com/in/sid-ali-kharef-b5195419b/) · [sidalikharef@gmail.com](mailto:sidalikharef@gmail.com)**
 
 <img src="https://komarev.com/ghpvc/?username=sidalikharef&label=PROFILE%20VIEWS&color=ff5837&style=flat-square" alt="Profile views" />
 
