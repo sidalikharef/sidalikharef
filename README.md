@@ -146,6 +146,42 @@ An independent open-source media player, discovery platform and streaming ecosys
 
 ---
 
+### DitherRune — Local-First Image Dithering Studio
+
+**Founder, Project Lead & Core Maintainer** · Free & Open Source (MIT) · Active development
+
+A browser-native image-processing studio for exploring pixel textures, monochrome and full-color dithering, and palette-based graphics. Images are processed on the device without an account or server-side image upload.
+
+- Nine dithering algorithms, 19 built-in palettes, custom palettes and local palette extraction
+- Live original/result comparison, worker-backed previews and format-aware exports
+- Batch conversion and ZIP downloads, with PNG, JPEG, WebP and browser-dependent AVIF support
+
+`JavaScript` `HTML` `CSS` `Canvas API` `Web Workers` `ES Modules`
+
+The new website and standalone Playground deployment are prepared; live availability is being verified.
+
+[![Website](https://img.shields.io/badge/Website-DitherRune-FF5837?style=flat-square&labelColor=171719)](https://ditterlab.sidalikharef.cc/)
+[![Playground](https://img.shields.io/badge/Editor-Playground-FF5837?style=flat-square&labelColor=171719)](https://ditterlab-playground.sidalikharef.cc/)
+[![GitHub](https://img.shields.io/badge/GitHub-Source-FF5837?style=flat-square&labelColor=171719)](https://github.com/sidalikharef/js-image-dithering-converter-and-compression)
+[![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/FRwW8tH4k)
+
+---
+
+### RouteRune — Open-Source Gaming Route Measurement
+
+**Creator, Project Lead & Core Maintainer** · Open Source (Apache-2.0) · In development
+
+A Rust-first experimental project exploring transparent, user-owned gaming network routes. The development preview measures authorized private-route TCP connection latency, jitter and connection failures, with local route selection and an experimental native desktop interface.
+
+Game-specific routing, real-device gameplay latency improvement and hosted relay infrastructure are not yet verified. This is a development project, not a released gaming VPN.
+
+`Rust` `egui` `WireGuard` `Linux` `Windows` `Go`
+
+[![GitHub](https://img.shields.io/badge/GitHub-RouteRune-FF5837?style=flat-square&labelColor=171719)](https://github.com/sidalikharef/routerune)
+[![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/av6QbXYv9)
+
+---
+
 <a id="experience"></a>
 
 ## Professional experience
