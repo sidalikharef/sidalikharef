@@ -113,7 +113,11 @@ A bridal and occasionwear platform combining a customer-facing showcase with a d
 
 ---
 
-### Oprenix ERP — Enterprise Management Software
+### OPRenIX ERP — Enterprise Management Software
+
+<div align="center">
+  <img src="assets/projects/oprenix-mark.png" width="128" alt="OPRenIX ERP logo">
+</div>
 
 **Independent product** · In active development
 
