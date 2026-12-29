@@ -50,7 +50,7 @@ I take products from architecture and business requirements to secure APIs, user
 ### JiPay — Digital payments & FinTech
 
 <div align="center">
-  <a href="https://jipay.dz/"><img src="https://jipay.dz/logo.png" width="240" alt="JiPay logo"></a>
+  <a href="https://jipay.dz/"><img src="assets/projects/jipay-wordmark.png" width="240" alt="JiPay logo"></a>
 </div>
 
 **Co-Founder, Co-Owner & Board Member** · Senior Full-Stack & Security Engineer
@@ -74,7 +74,7 @@ Building a payment services platform spanning merchant services, digital transac
 ### PARQ DZ — Automotive ERP & Fleet Management
 
 <div align="center">
-  <a href="https://parqdz.online/"><img src="https://parqdz.online/brand/parq-wordmark.png" width="240" alt="PARQ DZ logo"></a>
+  <a href="https://parqdz.online/"><img src="assets/projects/parq-wordmark.png" width="240" alt="PARQ DZ logo"></a>
 </div>
 
 **Founder & Full-Stack Engineer** · Commercial SaaS · In active development
