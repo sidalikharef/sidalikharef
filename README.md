@@ -155,7 +155,7 @@ An independent open-source media player, discovery platform and streaming ecosys
 - Rust media core & playback planning (FFprobe inspection, device-profile decisions)
 - Tauri desktop shell + Preact/TypeScript UI
 - Optional Go + PostgreSQL backend (accounts/profiles/sync, experimental)
-- Cross-platform roadmap: Fedora experimental, Windows in development, TV/mobile/web planned
+- Cross-platform: Windows and Linux desktop preview; real iPhone UI development preview, mobile playback under testing; TV/web targets remain in development or planned
 
 `Rust` `Tauri` `Preact` `TypeScript` `Go` `PostgreSQL` `FFmpeg`
 
@@ -163,6 +163,16 @@ An independent open-source media player, discovery platform and streaming ecosys
 [![GitHub](https://img.shields.io/badge/GitHub-movirune-FF5837?style=flat-square&labelColor=171719)](https://github.com/sidalikharef/movirune)
 [![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/bcdaaJrh5)
 [![Case study](https://img.shields.io/badge/Case_study-Read_more-FF5837?style=flat-square&labelColor=171719)](https://sidalikharef.cc/projects/movirune)
+
+**Mobile development preview — real iPhone screenshots**
+
+<div align="center">
+  <img src="assets/movirune/mobile/onboarding.png" width="172" alt="Movirune iPhone — Onboarding">
+  <img src="assets/movirune/mobile/discover.jpg" width="172" alt="Movirune iPhone — Discover">
+  <img src="assets/movirune/mobile/anime.jpg" width="172" alt="Movirune iPhone — Anime">
+</div>
+
+Onboarding, discovery and anime catalogue UI captured on iPhone. Mobile playback remains under development; no app-store release is claimed. Catalogue artwork belongs to its respective rights holders.
 
 ---
 
