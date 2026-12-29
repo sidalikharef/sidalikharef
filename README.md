@@ -49,6 +49,10 @@ I take products from architecture and business requirements to secure APIs, user
 
 ### JiPay — Digital payments & FinTech
 
+<div align="center">
+  <a href="https://jipay.dz/"><img src="assets/projects/jipay-wordmark.png" width="240" alt="JiPay logo"></a>
+</div>
+
 **Co-Founder, Co-Owner & Board Member** · Senior Full-Stack & Security Engineer
 
 *Algeria · Pre-launch — official launch date to be announced*
@@ -69,6 +73,10 @@ Building a payment services platform spanning merchant services, digital transac
 
 ### PARQ DZ — Automotive ERP & Fleet Management
 
+<div align="center">
+  <a href="https://parqdz.online/"><img src="assets/projects/parq-wordmark.png" width="240" alt="PARQ DZ logo"></a>
+</div>
+
 **Founder & Full-Stack Engineer** · Commercial SaaS · In active development
 
 A unified platform for Algerian car rental agencies, dealerships, showrooms, importers and fleet operators.
@@ -87,6 +95,10 @@ A unified platform for Algerian car rental agencies, dealerships, showrooms, imp
 
 ### Lalla Élégance — Bridal & Ceremony Retail & Rental ERP
 
+<div align="center">
+  <a href="https://lalla-elegance.sidalikharef.cc/"><img src="assets/projects/lalla-emblem.png" width="128" alt="Lalla Élégance emblem"></a>
+</div>
+
 **Product Development & Full-Stack Engineering** · In active development
 
 A bridal and occasionwear platform combining a customer-facing showcase with a dedicated business administration ERP for dress rentals and sales.
@@ -101,7 +113,7 @@ A bridal and occasionwear platform combining a customer-facing showcase with a d
 
 ---
 
-### ERP DZ — Enterprise Management Software
+### Oprenix ERP — Enterprise Management Software
 
 **Independent product** · In active development
 
@@ -110,6 +122,10 @@ Business management software for Algerian companies, focused on purchasing, inve
 [Business inquiries](mailto:contact@sidalikharef.cc?subject=ERP%20DZ)
 
 ### Tarjuman — Offline-first AI Translation
+
+<div align="center">
+  <img src="assets/projects/tarjuman-icon.png" width="128" alt="Tarjuman logo">
+</div>
 
 **Independent product** · In active development · Free to use at launch
 
@@ -148,6 +164,10 @@ An independent open-source media player, discovery platform and streaming ecosys
 
 ### DitherRune — Local-First Image Dithering Studio
 
+<div align="center">
+  <a href="https://ditherrune.sidalikharef.cc/"><img src="https://raw.githubusercontent.com/sidalikharef/js-image-dithering-converter-and-compression/main/assets/dither-orbit.svg" width="128" alt="DitherRune logo"></a>
+</div>
+
 **Founder, Project Lead & Core Maintainer** · Free & Open Source (MIT) · Active development
 
 A browser-native image-processing studio for exploring pixel textures, monochrome and full-color dithering, and palette-based graphics. Images are processed on the device without an account or server-side image upload.
@@ -168,6 +188,10 @@ The DitherRune website and standalone Playground are now available at the offici
 ---
 
 ### RouteRune — Open-Source Gaming Route Measurement
+
+<div align="center">
+  <a href="https://github.com/sidalikharef/routerune"><img src="https://raw.githubusercontent.com/sidalikharef/routerune/main/assets/logo.svg" width="128" alt="RouteRune logo"></a>
+</div>
 
 **Creator, Project Lead & Core Maintainer** · Open Source (Apache-2.0) · In development
 
