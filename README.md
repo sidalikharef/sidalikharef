@@ -158,10 +158,10 @@ A browser-native image-processing studio for exploring pixel textures, monochrom
 
 `JavaScript` `HTML` `CSS` `Canvas API` `Web Workers` `ES Modules`
 
-The new website and standalone Playground deployment are prepared; live availability is being verified.
+The DitherRune website and standalone Playground are moving to the new domains below; deployment and live availability are pending verification.
 
-[![Website](https://img.shields.io/badge/Website-DitherRune-FF5837?style=flat-square&labelColor=171719)](https://ditterlab.sidalikharef.cc/)
-[![Playground](https://img.shields.io/badge/Editor-Playground-FF5837?style=flat-square&labelColor=171719)](https://ditterlab-playground.sidalikharef.cc/)
+[![Website](https://img.shields.io/badge/Website-DitherRune-FF5837?style=flat-square&labelColor=171719)](https://diterrune.sidalikharef.cc/)
+[![Playground](https://img.shields.io/badge/Editor-Playground-FF5837?style=flat-square&labelColor=171719)](https://diterrune-playground.sidalikharef.cc/)
 [![GitHub](https://img.shields.io/badge/GitHub-Source-FF5837?style=flat-square&labelColor=171719)](https://github.com/sidalikharef/js-image-dithering-converter-and-compression)
 [![Discord](https://img.shields.io/badge/Discord-Join_community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/FRwW8tH4k)
 
