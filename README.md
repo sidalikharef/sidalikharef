@@ -121,14 +121,16 @@ A bridal and occasionwear platform combining a customer-facing showcase with a d
 ### OPRenIX ERP — Enterprise Management Software
 
 <div align="center">
-  <img src="assets/projects/oprenix-mark.png" width="128" alt="OPRenIX ERP logo">
+  <a href="https://erp.sidalikharef.cc/"><img src="assets/projects/oprenix-mark.png" width="128" alt="OPRenIX ERP orbital logo"></a>
 </div>
 
-**Independent product** · In active development
+**Independent enterprise product** · Private alpha · In active development
 
-Business management software for Algerian companies, focused on purchasing, inventory, sales, invoicing and multi-branch operations.
+A modular ERP for business and property operations, including CRM, leasing, finance, invoicing, purchasing, inventory and facilities workflows. Private alpha testing and operational verification are ongoing; the public website introduces the product.
 
-[Business inquiries](mailto:contact@sidalikharef.cc?subject=ERP%20DZ)
+`Go` `Next.js` `React` `TypeScript` `PostgreSQL` `Docker`
+
+[![Website](https://img.shields.io/badge/Website-OPRenIX-E51027?style=flat-square&labelColor=171719)](https://erp.sidalikharef.cc/) [![Case study](https://img.shields.io/badge/Case_study-Read_more-E51027?style=flat-square&labelColor=171719)](https://sidalikharef.cc/projects/oprenix) [Business inquiries](mailto:contact@sidalikharef.cc?subject=OPRenIX%20ERP)
 
 ### Tarjuman — Offline-first AI Translation
 
@@ -181,21 +183,28 @@ Onboarding, discovery and anime catalogue UI captured on iPhone. Mobile playback
 
 ---
 
-### DitherRune — Local-First Image Dithering Studio
+### DitherRune — Local-First Pixel Art Studio
 
 <div align="center">
-  <a href="https://ditherrune.sidalikharef.cc/"><img src="https://raw.githubusercontent.com/sidalikharef/js-image-dithering-converter-and-compression/main/assets/dither-orbit.svg" width="128" alt="DitherRune logo"></a>
+  <a href="https://ditherrune.sidalikharef.cc/"><img src="assets/projects/ditherrune.svg" width="128" alt="DitherRune logo"></a>
 </div>
 
 **Founder, Project Lead & Core Maintainer** · Free & Open Source (MIT) · Active development
 
-A browser-native image-processing studio for exploring pixel textures, monochrome and full-color dithering, and palette-based graphics. Images are processed on the device without an account or server-side image upload.
+**Every pixel, intentional.** A browser-native pixel art studio for monochrome and full-color dithering, palette-based graphics, and game asset workflows. Images are processed on the device without an account or server-side image upload.
 
 - Nine dithering algorithms, 19 built-in palettes, custom palettes and local palette extraction
 - Live original/result comparison, worker-backed previews and format-aware exports
-- Batch conversion and ZIP downloads, with PNG, JPEG, WebP and browser-dependent AVIF support
+- Non-destructive crop and resize, true indexed PNG, palette interchange and portable `.drune` projects
+- Full-resolution sprite-sheet slicing to transparent PNG frames with JSON coordinates, repeating tile inspection, and batch conversion
+- Offline-capable Playground and Node.js CLI for repeatable processing
 
-`JavaScript` `HTML` `CSS` `Canvas API` `Web Workers` `ES Modules`
+`JavaScript` `HTML` `CSS` `Canvas API` `Web Workers` `ES Modules` `Node.js`
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sidalikharef/js-image-dithering-converter-and-compression/main/assets/screenshots/editor-dark.png" width="49%" alt="Actual DitherRune rebranded Playground with sample artwork">
+  <img src="https://raw.githubusercontent.com/sidalikharef/js-image-dithering-converter-and-compression/main/assets/screenshots/sprite-sheet.png" width="49%" alt="Actual DitherRune sprite-sheet slicing interface">
+</div>
 
 The DitherRune website and standalone Playground are now available at the official domains below.
 
