@@ -132,6 +132,16 @@ A modular ERP for business and property operations, including CRM, leasing, fina
 
 [![Website](https://img.shields.io/badge/Website-OPRenIX-E51027?style=flat-square&labelColor=171719)](https://erp.sidalikharef.cc/) [![Case study](https://img.shields.io/badge/Case_study-Read_more-E51027?style=flat-square&labelColor=171719)](https://sidalikharef.cc/projects/oprenix) [Business inquiries](mailto:contact@sidalikharef.cc?subject=OPRenIX%20ERP)
 
+| Implemented workspace (private alpha, synthetic demo data only) | Implemented marketing landing (illustrative product panel) |
+| --- | --- |
+| <img src="assets/projects/oprenix-workspace.webp" width="100%" alt="Implemented OPRenIX private-alpha dashboard with synthetic demo workspace; no production or client records"> | <img src="assets/projects/oprenix-landing.webp" width="100%" alt="Implemented OPRenIX marketing landing; product panel explicitly illustrative"> |
+
+<details>
+<summary>Mobile marketing landing (illustrative product panel)</summary>
+<br>
+<img src="assets/projects/oprenix-landing-mobile.webp" width="290" alt="Implemented mobile OPRenIX marketing landing with illustrative product panel">
+</details>
+
 ### Tarjuman — Offline-first AI Translation
 
 <div align="center">
