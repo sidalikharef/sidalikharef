@@ -74,7 +74,12 @@ Building a payment services platform spanning merchant services, digital transac
 ### PARQ DZ — Automotive ERP & Fleet Management
 
 <div align="center">
-  <a href="https://parqdz.online/"><img src="assets/projects/parq-wordmark.png" width="240" alt="PARQ DZ logo"></a>
+  <a href="https://parqdz.online/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/parq-logo-dark.svg">
+      <img src="assets/projects/parq-logo.svg" width="240" alt="PARQ DZ logo">
+    </picture>
+  </a>
 </div>
 
 **Founder & Full-Stack Engineer** · Commercial SaaS · In active development
