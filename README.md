@@ -75,10 +75,7 @@ Building a payment services platform spanning merchant services, digital transac
 
 <div align="center">
   <a href="https://parqdz.online/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/projects/parq-logo-dark.svg">
-      <img src="assets/projects/parq-logo.svg" width="240" alt="PARQ DZ logo">
-    </picture>
+    <img src="assets/projects/motion/parq.gif" width="240" alt="Animated PARQ DZ logo">
   </a>
 </div>
 
@@ -101,7 +98,7 @@ A unified platform for Algerian car rental agencies, dealerships, showrooms, imp
 ### Lalla Élégance — Bridal & Ceremony Retail & Rental ERP
 
 <div align="center">
-  <a href="https://lalla-elegance.sidalikharef.cc/"><img src="assets/projects/lalla-emblem.png" width="128" alt="Lalla Élégance emblem"></a>
+  <a href="https://lalla-elegance.sidalikharef.cc/"><img src="assets/projects/motion/lalla-elegance.gif" width="128" alt="Animated Lalla Élégance emblem"></a>
 </div>
 
 **Product Development & Full-Stack Engineering** · In active development
@@ -121,7 +118,7 @@ A bridal and occasionwear platform combining a customer-facing showcase with a d
 ### OPRenIX ERP — Enterprise Management Software
 
 <div align="center">
-  <a href="https://erp.sidalikharef.cc/"><img src="assets/projects/oprenix-mark.png" width="128" alt="OPRenIX ERP orbital logo"></a>
+  <a href="https://erp.sidalikharef.cc/"><img src="assets/projects/motion/oprenix.gif" width="128" alt="Animated OPRenIX ERP orbital logo"></a>
 </div>
 
 **Independent enterprise product** · Private alpha · In active development
@@ -161,10 +158,7 @@ Cross-platform translation and meeting transcription software combining speech r
 **Founder, Project Lead & Core Maintainer** · Free & Open Source (GPL-3.0-or-later) · In active development
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sidalikharef/movirune/develop/assets/branding/dark.png">
-    <img src="https://raw.githubusercontent.com/sidalikharef/movirune/develop/assets/branding/light.png" width="320" alt="Movirune logo">
-  </picture>
+  <a href="https://movirune.sidalikharef.cc/"><img src="assets/projects/motion/movirune.gif" width="320" alt="Animated Movirune logo"></a>
 </div>
 
 An independent open-source media player, discovery platform and streaming ecosystem powered by Rust. Built for a unified cinematic entertainment experience across desktop, smart TV, mobile and web targets — with user-controlled media sources, transparent platform status, and no mandatory subscription for basic local playback.
@@ -196,7 +190,7 @@ Onboarding, discovery and anime catalogue UI captured on iPhone. Mobile playback
 ### DitherRune — Local-First Pixel Art Studio
 
 <div align="center">
-  <a href="https://ditherrune.sidalikharef.cc/"><img src="assets/projects/ditherrune.svg" width="128" alt="DitherRune logo"></a>
+  <a href="https://ditherrune.sidalikharef.cc/"><img src="assets/projects/motion/ditherrune.gif" width="128" alt="Animated DitherRune logo"></a>
 </div>
 
 **Founder, Project Lead & Core Maintainer** · Free & Open Source (MIT) · Active development
@@ -228,7 +222,7 @@ The DitherRune website and standalone Playground are now available at the offici
 ### RouteRune — Open-Source Gaming Route Measurement
 
 <div align="center">
-  <a href="https://github.com/sidalikharef/routerune"><img src="https://raw.githubusercontent.com/sidalikharef/routerune/main/assets/logo.svg" width="128" alt="RouteRune logo"></a>
+  <a href="https://github.com/sidalikharef/routerune"><img src="assets/projects/motion/routerune.gif" width="128" alt="Animated RouteRune logo"></a>
 </div>
 
 **Creator, Project Lead & Core Maintainer** · Open Source (Apache-2.0) · In development
